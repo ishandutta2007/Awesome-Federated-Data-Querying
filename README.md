@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[MongoDB Atlas Data Federation](https://mongodb.com)**  
-
-  Serverless query federation service allowing developers to query, join, and transform live MongoDB Atlas clusters alongside AWS S3, Azure Blob, and Google Cloud Storage buckets using MQL or SQL.
-
-
-
-- **[Starburst Galaxy](https://starburst.io)**  
-
-  Fully managed cloud data lakehouse and federated SQL platform powered by Trino featuring Warp Speed acceleration, cross-cloud governance, and 50+ enterprise connectors.
-
-
-
-- **[Dremio Cloud](https://dremio.com)**  
-
-  Self-service lakehouse and federated query platform built on Apache Arrow and Apache Iceberg featuring Reflections query acceleration, semantic views, and zero-copy database federation.
-
-
-
-- **[Trino (Enterprise / Managed Cloud Providers)](https://trino.io)**  
-
-  Commercial managed offerings (Starburst, Amazon Athena, Alibaba EMR) built around the open-source Trino MPP SQL engine for interactive petabyte-scale cross-source analytics.
-
-
-
-- **[Denodo Platform](https://denodo.com)**  
-
-  Industry-benchmark enterprise data virtualization and logical data fabric platform unifying relational databases, cloud warehouses, SaaS APIs, and big data lakes with AI-assisted query optimization.
-
-
-
-- **[Google BigQuery Omni](https://google.com)**  
-
-  Multi-cloud analytics and federated query service enabling enterprises to run standard BigQuery SQL directly over data stored in AWS S3 and Azure Blob Storage without moving data across clouds.
-
-
-
-- **[Snowflake (External Tables, Apache Iceberg & Cross-Cloud)](https://snowflake.com)**  
-
-  Cloud data platform supporting federated querying across external S3/GCS/Azure data lakes, open Apache Iceberg catalogs, and zero-copy cross-cloud data sharing.
-
-
-
-- **[MotherDuck](https://motherduck.com)**  
-
-  Serverless cloud analytics platform powered by DuckDB enabling hybrid query execution that seamlessly joins local DuckDB tables and Parquet files with cloud data warehouses.
-
-
-
-- **[DuckDB (Enterprise Ecosystem & Commercial Extensions)](https://duckdb.org)**  
-
-  Ubiquitous high-speed analytical SQL engine deployed across cloud notebooks, edge devices, and commercial lakehouse connectors (`httpfs`, `postgres`, `mysql`, `iceberg`) for zero-copy querying.
-
-
-
-- **[Presto (IBM watsonx.data & Ahana / Managed Presto)](https://prestodb.io)**  
-
-  Enterprise-supported distributed SQL query engine (with native C++ Velox acceleration) federating object storage, relational databases, and NoSQL stores for BI and AI workloads.
+| Platform | Description | Company Size (Revenue / Valuation) | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Google BigQuery Omni](https://google.com)** | Multi-cloud analytics and federated query service enabling enterprises to run standard BigQuery SQL directly over data stored in AWS S3 and Azure Blob Storage without moving data across clouds. | ~$350B+ annual revenue (Alphabet / Google) | $0.06 per slot-hour (Enterprise Edition) | Standard BigQuery free tier: 1 TiB query data processed/month & 10 GiB active storage (external cloud egress fees still apply) |
+| **[Presto (IBM watsonx.data & Ahana / Managed Presto)](https://prestodb.io)** | Enterprise-supported distributed SQL query engine (with native C++ Velox acceleration) federating object storage, relational databases, and NoSQL stores for BI and AI workloads. | ~$62.8B annual revenue (IBM) | $1.00 per Resource Unit (RU) | 30-day free trial with capped active jobs/replications for initial evaluation |
+| **[Snowflake (External Tables, Apache Iceberg & Cross-Cloud)](https://snowflake.com)** | Cloud data platform supporting federated querying across external S3/GCS/Azure data lakes, open Apache Iceberg catalogs, and zero-copy cross-cloud data sharing. | ~$3.6B annual revenue (Snowflake Inc.) | $2.00 per credit (Standard Edition) + ~$23/TB/month storage | 30-day free trial with $400 in usage credits (no forever-free tier) |
+| **[MongoDB Atlas Data Federation](https://mongodb.com)** | Serverless query federation service allowing developers to query, join, and transform live MongoDB Atlas clusters alongside AWS S3, Azure Blob, and Google Cloud Storage buckets using MQL or SQL. | ~$2.0B annual revenue (MongoDB Inc.) | $5.00 per TB of data processed (10 MB minimum per query) | No forever-free tier for Data Federation (Atlas M0 free cluster is 512 MB storage, but Data Federation is strictly pay-per-TB) |
+| **[Starburst Galaxy](https://starburst.io)** | Fully managed cloud data lakehouse and federated SQL platform powered by Trino featuring Warp Speed acceleration, cross-cloud governance, and 50+ enterprise connectors. | $3.35B valuation (>$100M ARR) | $0.50 per compute credit (Pro Tier) | Forever-free tier: up to 3 clusters; plus 30-day free trial with $500 in compute credits |
+| **[Trino (Enterprise / Managed Cloud Providers)](https://trino.io)** | Commercial managed offerings (Starburst, Amazon Athena, Alibaba EMR) built around the open-source Trino MPP SQL engine for interactive petabyte-scale cross-source analytics. | $3.35B valuation (Starburst) / AWS (Amazon Athena) | $5.00 per TB scanned (Amazon Athena, 10 MB min/query) or $0.50/credit (Starburst) | Amazon Athena: no free tier for queries (DDL/failed queries free); Starburst: 3 forever-free clusters + 30-day/$500 trial |
+| **[Dremio Cloud](https://dremio.com)** | Self-service lakehouse and federated query platform built on Apache Arrow and Apache Iceberg featuring Reflections query acceleration, semantic views, and zero-copy database federation. | $2.0B valuation (~$40M–$66M est. ARR) | $0.20 per DCU (Dremio Compute Unit) | Forever-free Standard tier: up to 10 users, 200 tables, 1,000 views, Small engine cap; plus 30-day trial with $400 credit |
+| **[Denodo Platform](https://denodo.com)** | Industry-benchmark enterprise data virtualization and logical data fabric platform unifying relational databases, cloud warehouses, SaaS APIs, and big data lakes with AI-assisted query optimization. | ~$164M–$288M est. annual revenue ($336M+ Series B) | Custom enterprise quote (consumption-based by GB/TB processed, data products & cores) | Developer Tier: 60-day free evaluation (4-core limit); Cloud Marketplace Professional tier: 30-day free trial |
+| **[MotherDuck](https://motherduck.com)** | Serverless cloud analytics platform powered by DuckDB enabling hybrid query execution that seamlessly joins local DuckDB tables and Parquet files with cloud data warehouses. | $400M valuation ($133M total funding) | $250/month per org + metered usage (Business Plan) | Forever-free Lite plan: up to 3 active users, 2 service accounts, 10 GB storage, 10 hrs/month Pulse compute |
+| **[DuckDB (Enterprise Ecosystem & Commercial Extensions)](https://duckdb.org)** | Ubiquitous high-speed analytical SQL engine deployed across cloud notebooks, edge devices, and commercial lakehouse connectors (`httpfs`, `postgres`, `mysql`, `iceberg`) for zero-copy querying. | Acquired by AWS (DuckDB Labs; terms undisclosed) | $0 (MIT open-source; MotherDuck Business starts at $250/month) | Forever-free MIT-licensed local/embedded engine with unlimited local compute & storage |
 
 
 
